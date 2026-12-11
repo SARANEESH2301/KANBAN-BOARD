@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kanban Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="app-header">
+    <h1 class="app-title">Kanban Board</h1>
+
+    <form class="task-form" id="task-form">
+      <label class="visually-hidden" for="task-input">Task title</label>
+      <input class="task-input" id="task-input" type="text" placeholder="What needs doing?">
+
+      <label class="visually-hidden" for="priority-select">Priority</label>
+      <select class="priority-select" id="priority-select">
+        <option value="low">Low</option>
+        <option value="medium" selected>Medium</option>
+        <option value="high">High</option>
+      </select>
+
+      <button class="add-button" type="submit">Add task</button>
+    </form>
+  </header>
+
+  <main class="board">
+
+    <section class="column" id="todo" data-status="todo">
+      <h2 class="column-title">To Do <span class="column-count">(0)</span></h2>
+      <div class="task-list"></div>
+    </section>
+
+    <section class="column" id="in-progress" data-status="doing">
+      <h2 class="column-title">In Progress <span class="column-count">(0)</span></h2>
+      <div class="task-list"></div>
+    </section>
+
+    <section class="column" id="done" data-status="done">
+      <h2 class="column-title">Done <span class="column-count">(0)</span></h2>
+      <div class="task-list"></div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
